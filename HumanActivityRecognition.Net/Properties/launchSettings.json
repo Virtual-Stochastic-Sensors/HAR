@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "HumanActivityRecognition.Net": {
+      "commandName": "Project",
+      "commandLineArgs": "\"$(ProjectDir)Data\""
+    }
+  }
+}

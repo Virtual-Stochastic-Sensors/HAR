@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Projektmappenelemente/">
+    <File Path="ReadMe.md" />
+  </Folder>
+  <Project Path="ASPN.Net.Test/ASPN.Net.Test.csproj" />
+  <Project Path="ASPN.Net/ASPN.Net.csproj" />
+  <Project Path="CasasArubaParser/CasasArubaParser.csproj" />
+  <Project Path="HumanActivityRecognition.Net/HumanActivityRecognition.Net.csproj" />
+  <Project Path="TraceConverter/TraceConverter.csproj" />
+</Solution>

@@ -1,0 +1,103 @@
+Activity;Next Activity;Probability;Count
+van_Sleeping;Bed_to_Toilet;0.3877551020408163;152
+van_Sleeping;Sleeping -> Meal_Preparation;0.44387755102040816;174
+van_Sleeping;Sleeping -> Bed_to_Toilet;0.002551020408163265;1
+van_Sleeping;Meal_Preparation;0.08673469387755102;34
+van_Sleeping;Sleeping -> Sleeping;0.03316326530612245;13
+van_Sleeping;Sleeping -> Relax;0.02806122448979592;11
+van_Sleeping;Relax;0.015306122448979591;6
+van_Sleeping;Sleeping -> Leave_Home;0.002551020408163265;1
+van_Bed_to_Toilet;Sleeping;0.9803921568627451;150
+van_Bed_to_Toilet;Bed_to_Toilet -> Sleeping;0.013071895424836602;2
+van_Bed_to_Toilet;Meal_Preparation;0.006535947712418301;1
+van_Meal_Preparation;Meal_Preparation -> Meal_Preparation;0.2587101556708673;349
+van_Meal_Preparation;Meal_Preparation -> Relax;0.17790956263899185;240
+van_Meal_Preparation;Eating;0.1111934766493699;150
+van_Meal_Preparation;Relax;0.35656041512231285;481
+van_Meal_Preparation;Work;0.005930318754633061;8
+van_Meal_Preparation;Meal_Preparation -> Housekeeping;0.0014825796886582653;2
+van_Meal_Preparation;Meal_Preparation -> Respirate;0.0007412898443291327;1
+van_Meal_Preparation;Meal_Preparation -> Eating;0.03558191252779837;48
+van_Meal_Preparation;Meal_Preparation -> Work;0.012601927353595256;17
+van_Meal_Preparation;Meal_Preparation -> Leave_Home;0.0340993328391401;46
+van_Meal_Preparation;Leave_Home;0.0037064492216456633;5
+van_Meal_Preparation;Housekeeping;0.0014825796886582653;2
+van_Relax;Housekeeping;0.003051438535309503;7
+van_Relax;Relax -> Meal_Preparation;0.11944202266782912;274
+van_Relax;Meal_Preparation;0.11595466434176112;266
+van_Relax;Eating;0.003923278116826504;9
+van_Relax;Relax -> Housekeeping;0.004795117698343505;11
+van_Relax;Relax -> Leave_Home;0.07367044463818657;169
+van_Relax;Relax -> Relax;0.5344376634699215;1226
+van_Relax;Work;0.006538796861377506;15
+van_Relax;Relax -> Work;0.023539668700959023;54
+van_Relax;Relax -> Sleeping;0.08936355710549258;205
+van_Relax;Relax -> Respirate;0.0013077593722755014;3
+van_Relax;Leave_Home;0.003923278116826504;9
+van_Relax;Relax -> Wash_Dishes;0.0026155187445510027;6
+van_Relax;Sleeping;0.006102877070619006;14
+van_Relax;Relax -> Eating;0.003923278116826504;9
+van_Relax;Wash_Dishes;0.0074106364428945075;17
+van_Housekeeping;Housekeeping -> Meal_Preparation;0.12903225806451613;4
+van_Housekeeping;Housekeeping -> Leave_Home;0.25806451612903225;8
+van_Housekeeping;Relax;0.1935483870967742;6
+van_Housekeeping;Housekeeping -> Work;0.03225806451612903;1
+van_Housekeeping;Leave_Home;0.0967741935483871;3
+van_Housekeeping;Work;0.03225806451612903;1
+van_Housekeeping;Housekeeping -> Relax;0.22580645161290322;7
+van_Housekeeping;Housekeeping -> Respirate;0.03225806451612903;1
+van_Eating;Wash_Dishes;0.12393162393162394;29
+van_Eating;Eating -> Work;0.042735042735042736;10
+van_Eating;Eating -> Leave_Home;0.20085470085470086;47
+van_Eating;Relax;0.15384615384615385;36
+van_Eating;Meal_Preparation;0.07264957264957266;17
+van_Eating;Eating -> Relax;0.21794871794871795;51
+van_Eating;Eating -> Meal_Preparation;0.08974358974358974;21
+van_Eating;Eating -> Eating;0.042735042735042736;10
+van_Eating;Eating -> Sleeping;0.008547008547008548;2
+van_Eating;Eating -> Wash_Dishes;0.03418803418803419;8
+van_Eating;Eating -> Housekeeping;0.004273504273504274;1
+van_Eating;Work;0.004273504273504274;1
+van_Eating;Leave_Home;0.004273504273504274;1
+van_Wash_Dishes;Wash_Dishes -> Housekeeping;0.03225806451612903;2
+van_Wash_Dishes;Work;0.03225806451612903;2
+van_Wash_Dishes;Leave_Home;0.016129032258064516;1
+van_Wash_Dishes;Wash_Dishes -> Work;0.04838709677419355;3
+van_Wash_Dishes;Wash_Dishes -> Eating;0.016129032258064516;1
+van_Wash_Dishes;Relax;0.3709677419354839;23
+van_Wash_Dishes;Wash_Dishes -> Relax;0.3387096774193548;21
+van_Wash_Dishes;Wash_Dishes -> Leave_Home;0.08064516129032258;5
+van_Wash_Dishes;Wash_Dishes -> Meal_Preparation;0.06451612903225806;4
+van_Leave_Home;Enter_Home;0.1179245283018868;50
+van_Leave_Home;Leave_Home -> Enter_Home;0.8820754716981132;374
+van_Enter_Home;Leave_Home;0.07783018867924528;33
+van_Enter_Home;Enter_Home -> Relax;0.28537735849056606;121
+van_Enter_Home;Enter_Home -> Leave_Home;0.16037735849056603;68
+van_Enter_Home;Enter_Home -> Work;0.04009433962264151;17
+van_Enter_Home;Meal_Preparation;0.10849056603773585;46
+van_Enter_Home;Enter_Home -> Meal_Preparation;0.2759433962264151;117
+van_Enter_Home;Work;0.0047169811320754715;2
+van_Enter_Home;Eating;0.01179245283018868;5
+van_Enter_Home;Relax;0.025943396226415096;11
+van_Enter_Home;Housekeeping;0.0047169811320754715;2
+van_Enter_Home;Enter_Home -> Sleeping;0.0047169811320754715;2
+van_Work;Work -> Relax;0.25157232704402516;40
+van_Work;Work -> Sleeping;0.025157232704402517;4
+van_Work;Work -> Work;0.1761006289308176;28
+van_Work;Work -> Housekeeping;0.018867924528301886;3
+van_Work;Meal_Preparation;0.0880503144654088;14
+van_Work;Work -> Eating;0.006289308176100629;1
+van_Work;Work -> Leave_Home;0.15723270440251572;25
+van_Work;Relax;0.06918238993710692;11
+van_Work;Work -> Meal_Preparation;0.16352201257861634;26
+van_Work;Housekeeping;0.006289308176100629;1
+van_Work;Eating;0.006289308176100629;1
+van_Work;Leave_Home;0.012578616352201259;2
+van_Work;Work -> Wash_Dishes;0.006289308176100629;1
+van_Work;Respirate;0.006289308176100629;1
+van_Work;Wash_Dishes;0.006289308176100629;1
+van_Respirate;Respirate -> Relax;0.3333333333333333;2
+van_Respirate;Relax;0.16666666666666666;1
+van_Respirate;Meal_Preparation;0.16666666666666666;1
+van_Respirate;Respirate -> Meal_Preparation;0.16666666666666666;1
+van_Respirate;Respirate -> Leave_Home;0.16666666666666666;1
