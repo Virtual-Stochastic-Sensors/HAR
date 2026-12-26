@@ -1,4 +1,4 @@
-﻿#define FinalResults
+﻿﻿#define FinalResults
 using ASPN.Net.SingleToken;
 using HumanActivityRecognition.Net.Distances;
 using MathNet.Numerics.Statistics;
@@ -63,7 +63,15 @@ internal partial class Program
         string[] top10AllReal = ["M009", "M014", "M030", "M026", "M001", "M004", "M013", "M006", "M005", "M002"]; // top 10 sensors real wo n l e, see results.xlsx
         string[] bottom10AllReal = ["M011", "M017", "M007", "M023", "M015", "M020", "M022", "M010", "M024", "M008"]; // bottom 10 sensors real wo n l e, see results.xlsx
 
+        string[] top10HammingSim = ["M013", "M019", "M012", "M018", "M002", "M026", "M001", "M015", "M027", "M007"]; // top 10 sensors, quality_wo_none_enter_leave in Hamming/heatMap_sim.csv
+        string[] bottom10HammingSim = ["M017", "M023", "M024", "M022", "M010", "M028", "M021", "M008", "M011", "M025"]; // bottom 10 sensors, quality_wo_none_enter_leave in Hamming/heatMap_sim.csv
+        string[] top10HammingReal = ["M009", "M013", "M030", "M001", "M006", "M026", "M002", "M014", "M029", "M004"]; // top 10 sensors, quality_wo_none_enter_leave in Hamming/heatMap_real.csv
+        string[] bottom10HammingReal = ["M018", "M019", "M015", "M007", "M022", "M008", "M023", "M020", "M024", "M010"]; // bottom 10 sensors, quality_wo_none_enter_leave in Hamming/heatMap_real.csv
 
+        string[] top10EqualWeightsSim = ["M014", "M009", "M006", "M026", "M012", "M001", "M004", "M003", "M018", "M029"]; // top 10 sensors, quality_wo_none_enter_leave in EqualWeights/heatMap_sim.csv
+        string[] bottom10EqualWeightsSim = ["M017", "M028", "M016", "M023", "M025", "M022", "M011", "M024", "M010", "M008"]; // bottom 10 sensors, quality_wo_none_enter_leave in EqualWeights/heatMap_sim.csv
+        string[] top10EqualWeightsReal = ["M004", "M014", "M026", "M009", "M005", "M030", "M001", "M006", "M027", "M029"]; // top 10 sensors, quality_wo_none_enter_leave in EqualWeights/heatMap_real.csv
+        string[] bottom10EqualWeightsReal = ["M023", "M017", "M007", "M020", "M011", "M015", "M010", "M022", "M024", "M008"]; // bottom 10 sensors, quality_wo_none_enter_leave in EqualWeights/heatMap_real.csv
 
         string[][] sensorToIgnore = Enumerable.Empty<string[]>()
 #if !FinalResults
@@ -94,6 +102,24 @@ internal partial class Program
             .Append(sensors.Except(bottom10AllSim).ToArray())
             .Append(sensors.Except(top10AllReal).ToArray())
             .Append(sensors.Except(bottom10AllReal).ToArray())
+            // best/worst sensors of each distance measure
+            .Append(top10HammingSim)
+            .Append(sensors.Except(top10HammingSim).ToArray())
+            .Append(bottom10HammingSim)
+            .Append(sensors.Except(bottom10HammingSim).ToArray())
+            .Append(top10HammingReal)
+            .Append(sensors.Except(top10HammingReal).ToArray())
+            .Append(bottom10HammingReal)
+            .Append(sensors.Except(bottom10HammingReal).ToArray())
+            .Append(top10EqualWeightsSim)
+            .Append(sensors.Except(top10EqualWeightsSim).ToArray())
+            .Append(bottom10EqualWeightsSim)
+            .Append(sensors.Except(bottom10EqualWeightsSim).ToArray())
+            .Append(top10EqualWeightsReal)
+            .Append(sensors.Except(top10EqualWeightsReal).ToArray())
+            .Append(bottom10EqualWeightsReal)
+            .Append(sensors.Except(bottom10EqualWeightsReal).ToArray())
+            .DistinctBy(ignored => string.Join(',', ignored.Order())) // some of the lists contain the same sensors
 #endif
             .ToArray();
         int[] traceLength = [1000, 2500, 5000, 7500, 10000, 15000, 20000];
