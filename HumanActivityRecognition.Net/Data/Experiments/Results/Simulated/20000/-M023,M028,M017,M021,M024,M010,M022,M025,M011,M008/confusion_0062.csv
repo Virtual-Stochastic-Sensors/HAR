@@ -1,0 +1,13 @@
+act \ pred;(none);Bed_to_Toilet;Eating;Enter_Home;Leave_Home;Meal_Preparation;Relax;Respirate;Sleeping;Wash_Dishes;Work
+(none);4.739;;8;15;11;27;116;2;252;;4
+Bed_to_Toilet;;33;;;;;;;102;;
+Eating;11;;151;;;;;;;;
+Enter_Home;169;;;6;1;5;1;;;;3
+Housekeeping;10;;;;;;;;;;
+Leave_Home;873;;;3;12;;;;;;1
+Meal_Preparation;43;;2;;;878;26;;;;
+Relax;56;;1;;;8;5.125;;21;;
+Respirate;3;;;;;;2;;;;20
+Sleeping;4;1;;;;;;;7.057;;
+Wash_Dishes;3;;;;;5;;;;2;
+Work;2;;;;;;;;;;186

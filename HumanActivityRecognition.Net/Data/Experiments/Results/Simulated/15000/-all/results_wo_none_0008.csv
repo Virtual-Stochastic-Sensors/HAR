@@ -1,0 +1,14 @@
+Activity;Precision;Recall;F1-Score;Samples
+Bed_to_Toilet;NaN;0;NaN;83
+Eating;NaN;0;NaN;133
+Enter_Home;NaN;0;NaN;23
+Housekeeping;NaN;0;NaN;60
+Leave_Home;NaN;0;NaN;839
+Meal_Preparation;NaN;0;NaN;868
+Relax;NaN;0;NaN;5.096
+Respirate;NaN;0;NaN;3
+Sleeping;0,3812932474349797;0,3812022900763359;0,38124776333054994;4.192
+Wash_Dishes;NaN;0;NaN;33
+Work;NaN;0;NaN;11
+Macro Average;0,03466302249408906;0,03465475364330326;0,03465888757550454;
+Weighted Average;0,14093830290516135;0,14090468212679658;0,14092149051068384;

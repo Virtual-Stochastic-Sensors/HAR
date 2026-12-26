@@ -1,0 +1,9 @@
+Activity;Precision;Recall;F1-Score;Samples
+Eating;NaN;0;NaN;3
+Enter_Home;NaN;0;NaN;1
+Leave_Home;NaN;0;NaN;91
+Meal_Preparation;NaN;0;NaN;49
+Relax;NaN;0;NaN;360
+Work;NaN;0;NaN;19
+Macro Average;0;0;0;
+Weighted Average;0;0;0;
