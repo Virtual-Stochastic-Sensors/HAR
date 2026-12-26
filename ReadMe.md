@@ -76,16 +76,14 @@ cd HAR
 
 ### Run the experiments
 
-> **Number format:** the saved result files use the German number format, and the program reads them with the format of your system. With another format, e.g. English, it stops with an exception. On Linux, start it with `LC_ALL=de_DE.UTF-8` as shown below. On Windows, set the regional format to German.
-
 ```
-LC_ALL=de_DE.UTF-8 dotnet run -c Release --project HumanActivityRecognition.Net -- HumanActivityRecognition.Net/Data
+dotnet run -c Release --project HumanActivityRecognition.Net -- HumanActivityRecognition.Net/Data
 ```
 
 The first argument is the `Data` folder. By default, both distances are calculated. To calculate only one of them, add its name (`Hamming` or `EqualWeights`):
 
 ```
-LC_ALL=de_DE.UTF-8 dotnet run -c Release --project HumanActivityRecognition.Net -- HumanActivityRecognition.Net/Data EqualWeights
+dotnet run -c Release --project HumanActivityRecognition.Net -- HumanActivityRecognition.Net/Data EqualWeights
 ```
 
 The program
@@ -97,6 +95,8 @@ The program
 5. calculates the type-3 reconstruction quality.
 
 Existing traces and decoded paths are reused, so a run with the included data only takes a few minutes. The program can be stopped and started again at any time.
+
+The result files use the German number format (decimal comma), independent of the system settings.
 
 There are two modes, selected by the first line of [Program.cs](HumanActivityRecognition.Net/Program.cs):
 

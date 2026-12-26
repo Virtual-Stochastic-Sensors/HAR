@@ -1,8 +1,9 @@
-﻿﻿#define FinalResults
+﻿#define FinalResults
 using ASPN.Net.SingleToken;
 using HumanActivityRecognition.Net.Distances;
 using MathNet.Numerics.Statistics;
 using System.Collections.Concurrent;
+using System.Globalization;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 using System.Text.RegularExpressions;
@@ -13,6 +14,9 @@ internal partial class Program
 {
     private static int Main(string[] args)
     {
+        // the result files use the german number format, independent of the system settings
+        CultureInfo.CurrentCulture = CultureInfo.DefaultThreadCurrentCulture = CultureInfo.GetCultureInfo("de-DE");
+
         //string outFile = @"D:\Programme\HumanActivityRecognition\HumanActivityRecognition\shared_files\casas_aruba_2010\set_01\training\symbol_output_probs_60s.csv";
         //string distFile = @"D:\Programme\HumanActivityRecognition\HumanActivityRecognition\shared_files\casas_aruba_2010\set_01\training\theoretical_dists.csv";
         //string pathFile = @"D:\Programme\HumanActivityRecognition\HumanActivityRecognition\shared_files\casas_aruba_2010\set_01\test\trace_01.csv";
