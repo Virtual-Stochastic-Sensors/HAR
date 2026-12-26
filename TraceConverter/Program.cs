@@ -30,12 +30,8 @@ while((str = sr.ReadLine()) != null)
     for(int i = 0; i < sensors.Length; i++)
     {
         var time = TimeSpan.FromSeconds(timestep + i / 100.0);
-        sw.WriteLine($"{(start+time):yyyy-MM-dd hh:mm:ss.FFFFFF},{sensors[i]},{activity}");
+        sw.WriteLine($"{(start+time):yyyy-MM-dd HH:mm:ss.FFFFFF},{sensors[i]},{activity}");
     }
   
 }
-
-
-
-
-
+sw.Flush(); // otherwise the end of the file is missing
