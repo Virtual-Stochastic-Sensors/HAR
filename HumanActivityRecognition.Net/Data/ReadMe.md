@@ -1,4 +1,6 @@
 # Data/Model
+- ___data.gz___ - Casas Aruba dataset (https://doi.org/10.5281/zenodo.15708568)
+
 - ___aruba.jpg___ - Picture of the system showing the sensor setup
 
 - ___.csv___ seperated by `;` in english number format
